@@ -18,9 +18,7 @@ export default function Topbar() {
           </span>
         </div>
         <div className="flex gap-[18px] items-center text-[#D8B26E]">
-          <a href="#" className="opacity-85 hover:opacity-100 transition-opacity">Facebook</a>
-          <a href="#" className="opacity-85 hover:opacity-100 transition-opacity">Instagram</a>
-          <a href="#" className="opacity-85 hover:opacity-100 transition-opacity">TikTok</a>
+          <a href="https://www.facebook.com/regielyn.ugay" target="_blank" rel="noopener noreferrer" className="opacity-85 hover:opacity-100 transition-opacity">Facebook</a>
         </div>
       </div>
     </div>

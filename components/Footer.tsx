@@ -62,10 +62,10 @@ export default function Footer() {
             <ul className="flex flex-col gap-[11px] list-none m-0 p-0">
               <li>0916&nbsp;697&nbsp;3667</li>
               <li>0950&nbsp;341&nbsp;6819</li>
-              <li>hello@cathaleyasouvenir.com</li>
+              <li>cathaleyasouvenir@gmail.com</li>
               <li>
-                <a href="#" className="hover:text-[#D8B26E] transition-colors">
-                  Facebook · Instagram · TikTok
+                <a href="https://www.facebook.com/regielyn.ugay" target="_blank" rel="noopener noreferrer" className="hover:text-[#D8B26E] transition-colors">
+                  Facebook
                 </a>
               </li>
             </ul>
