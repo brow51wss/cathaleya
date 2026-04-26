@@ -5,10 +5,31 @@ import { FormEvent, useState } from "react";
 
 export default function Contact() {
   const [submitted, setSubmitted] = useState(false);
+  const [loading,   setLoading]   = useState(false);
+  const [error,     setError]     = useState(false);
 
-  function handleSubmit(e: FormEvent<HTMLFormElement>) {
+  async function handleSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    setSubmitted(true);
+    setLoading(true);
+    setError(false);
+
+    try {
+      const res = await fetch("https://formsubmit.co/ajax/cathaleyasouvenir@gmail.com", {
+        method: "POST",
+        headers: { Accept: "application/json" },
+        body: new FormData(e.currentTarget),
+      });
+
+      if (res.ok) {
+        setSubmitted(true);
+      } else {
+        setError(true);
+      }
+    } catch {
+      setError(true);
+    } finally {
+      setLoading(false);
+    }
   }
 
   return (
@@ -47,12 +68,18 @@ export default function Contact() {
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="grid grid-cols-2 gap-[14px]">
+                {/* Formsubmit config — hidden */}
+                <input type="hidden" name="_captcha" value="false" />
+                <input type="hidden" name="_subject" value="New Inquiry — Cathaleya Souvenir" />
+                <input type="hidden" name="_template" value="table" />
+
                 <div>
                   <label className="block font-[family-name:var(--font-montserrat)] text-[10px] tracking-[0.2em] uppercase text-[rgba(255,248,242,0.6)] mb-2">
                     Your Name
                   </label>
                   <input
                     type="text"
+                    name="name"
                     required
                     placeholder="Juan Dela Cruz"
                     className="w-full bg-transparent border-0 border-b border-[rgba(255,248,242,0.25)] text-[#FFF8F2] font-[family-name:var(--font-poppins)] text-[14px] pb-2 outline-none focus:border-[#D8B26E] transition-colors placeholder:text-[rgba(255,248,242,0.3)]"
@@ -64,6 +91,7 @@ export default function Contact() {
                   </label>
                   <input
                     type="email"
+                    name="email"
                     required
                     placeholder="you@example.com"
                     className="w-full bg-transparent border-0 border-b border-[rgba(255,248,242,0.25)] text-[#FFF8F2] font-[family-name:var(--font-poppins)] text-[14px] pb-2 outline-none focus:border-[#D8B26E] transition-colors placeholder:text-[rgba(255,248,242,0.3)]"
@@ -74,6 +102,7 @@ export default function Contact() {
                     Event Type
                   </label>
                   <select
+                    name="event_type"
                     required
                     className="w-full bg-transparent border-0 border-b border-[rgba(255,248,242,0.25)] text-[#FFF8F2] font-[family-name:var(--font-poppins)] text-[14px] pb-2 outline-none focus:border-[#D8B26E] transition-colors appearance-none"
                     style={{
@@ -95,6 +124,7 @@ export default function Contact() {
                   </label>
                   <input
                     type="text"
+                    name="quantity"
                     placeholder="e.g. 150 pcs"
                     className="w-full bg-transparent border-0 border-b border-[rgba(255,248,242,0.25)] text-[#FFF8F2] font-[family-name:var(--font-poppins)] text-[14px] pb-2 outline-none focus:border-[#D8B26E] transition-colors placeholder:text-[rgba(255,248,242,0.3)]"
                   />
@@ -104,18 +134,25 @@ export default function Contact() {
                     Tell us a bit more
                   </label>
                   <textarea
+                    name="message"
                     placeholder="Theme, colors, target date, anything else we should know..."
                     rows={3}
                     className="w-full bg-transparent border-0 border-b border-[rgba(255,248,242,0.25)] text-[#FFF8F2] font-[family-name:var(--font-poppins)] text-[14px] pb-2 outline-none focus:border-[#D8B26E] transition-colors resize-y placeholder:text-[rgba(255,248,242,0.3)]"
                   />
                 </div>
-                <div className="col-span-2 mt-[14px]">
+                <div className="col-span-2 mt-[14px] flex flex-col gap-3">
                   <button
                     type="submit"
-                    className="inline-flex items-center gap-[10px] font-[family-name:var(--font-montserrat)] font-semibold text-[11px] tracking-[0.2em] uppercase px-[22px] py-[13px] rounded-sm bg-[#C62839] text-white hover:bg-[#A41D2D] transition-colors border border-transparent cursor-pointer"
+                    disabled={loading}
+                    className="inline-flex items-center gap-[10px] font-[family-name:var(--font-montserrat)] font-semibold text-[11px] tracking-[0.2em] uppercase px-[22px] py-[13px] rounded-sm bg-[#C62839] text-white hover:bg-[#A41D2D] disabled:opacity-60 transition-colors border border-transparent cursor-pointer disabled:cursor-not-allowed"
                   >
-                    Send Inquiry <span className="font-serif text-sm translate-y-[-1px]">→</span>
+                    {loading ? "Sending…" : <>Send Inquiry <span className="font-serif text-sm translate-y-[-1px]">→</span></>}
                   </button>
+                  {error && (
+                    <p className="text-[rgba(255,248,242,0.6)] text-[13px]">
+                      Something went wrong. Please try again or message us on Messenger.
+                    </p>
+                  )}
                 </div>
               </form>
             )}
