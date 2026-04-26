@@ -60,8 +60,8 @@ export default function Footer() {
               Get in Touch
             </h5>
             <ul className="flex flex-col gap-[11px] list-none m-0 p-0">
-              <li>0916&nbsp;697&nbsp;3667</li>
-              <li>0950&nbsp;341&nbsp;6819</li>
+              <li><a href="tel:+639166973667" className="hover:text-[#D8B26E] transition-colors">0916&nbsp;697&nbsp;3667</a></li>
+              <li><a href="tel:+639503416819" className="hover:text-[#D8B26E] transition-colors">0950&nbsp;341&nbsp;6819</a></li>
               <li>cathaleyasouvenir@gmail.com</li>
               <li>
                 <a href="https://www.facebook.com/regielyn.ugay" target="_blank" rel="noopener noreferrer" className="hover:text-[#D8B26E] transition-colors">

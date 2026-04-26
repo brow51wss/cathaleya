@@ -14,7 +14,9 @@ export default function Topbar() {
             <svg className="w-3 h-3 opacity-70" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2">
               <path d="M22 16.92V21a1 1 0 0 1-1.11 1A19.86 19.86 0 0 1 2 3.11 1 1 0 0 1 3 2h4.09a1 1 0 0 1 1 .75l1 4a1 1 0 0 1-.27 1L7 9.27a16 16 0 0 0 7.73 7.73l1.5-1.82a1 1 0 0 1 1-.27l4 1a1 1 0 0 1 .77 1z" />
             </svg>
-            0916&nbsp;697&nbsp;3667 · 0950&nbsp;341&nbsp;6819
+            <a href="tel:+639166973667" className="hover:text-white transition-colors">0916&nbsp;697&nbsp;3667</a>
+            {" · "}
+            <a href="tel:+639503416819" className="hover:text-white transition-colors">0950&nbsp;341&nbsp;6819</a>
           </span>
         </div>
         <div className="flex gap-[18px] items-center text-[#D8B26E]">
