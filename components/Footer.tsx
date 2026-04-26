@@ -82,6 +82,18 @@ export default function Footer() {
           </div>
           <span>Personalized · Thoughtful · Timeless</span>
         </div>
+
+        <div className="mt-4 text-center font-[family-name:var(--font-montserrat)] text-[10px] tracking-[0.14em] text-[rgba(255,248,242,0.3)]">
+          Crafted by{" "}
+          <a
+            href="https://dumlaoandco.com/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-[rgba(255,248,242,0.6)] transition-colors"
+          >
+            Dumlao &amp; Co. Productions
+          </a>
+        </div>
       </div>
     </footer>
   );
