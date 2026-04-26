@@ -149,7 +149,7 @@ export default function Nav() {
         <a
           href="#contact"
           className={`fixed right-0 z-50 inline-flex items-center gap-[10px] font-[family-name:var(--font-montserrat)] font-semibold text-[11px] tracking-[0.2em] uppercase px-[22px] py-[13px] bg-[#C62839] text-white hover:bg-[#A41D2D] transition-all duration-300 cursor-pointer ${
-            scrolled ? "top-[14px]" : "top-[8px]"
+            scrolled ? "top-[14px]" : isDesktop ? "top-[8px]" : "top-[40px]"
           }`}
         >
           Inquire Now <span className="font-serif text-sm translate-y-[-1px]">→</span>
