@@ -86,7 +86,7 @@ export default function Occasions() {
               </h3>
               <p className="text-[#6B5E55] text-[13.5px] leading-[1.6] mb-6">{desc}</p>
               <a href="#" className="font-[family-name:var(--font-montserrat)] font-semibold text-[10px] tracking-[0.2em] uppercase text-[#C62839] inline-flex items-center gap-2">
-                Explore <span className="transition-transform duration-200 group-hover:translate-x-1">→</span>
+              {/* Hide  Explore <span className="transition-transform duration-200 group-hover:translate-x-1">→</span> */}
               </a>
             </article>
           ))}
