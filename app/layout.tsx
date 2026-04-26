@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     title: "Cathaleya Souvenir — Personalized Souvenirs & Keepsakes, Made with Heart",
     description:
       "From weddings and baptisms to corporate events and milestone celebrations — we craft custom souvenirs that feel personal, look elegant, and leave a lasting impression on every guest.",
-    url: "https://cathaleya.vercel.app",
+    url: "https://www.cathaleyasouvenir.com",
     siteName: "Cathaleya Souvenir",
     images: [
       {
