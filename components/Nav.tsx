@@ -14,14 +14,22 @@ const navLinks = [
 ];
 
 export default function Nav() {
-  const [scrolled, setScrolled]   = useState(false);
-  const [active,   setActive]     = useState("top");
-  const [menuOpen, setMenuOpen]   = useState(false);
+  const [scrolled,   setScrolled]   = useState(false);
+  const [active,     setActive]     = useState("top");
+  const [menuOpen,   setMenuOpen]   = useState(false);
+  const [isDesktop,  setIsDesktop]  = useState(false);
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 10);
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  useEffect(() => {
+    const check = () => setIsDesktop(window.innerWidth >= 1152);
+    check();
+    window.addEventListener("resize", check, { passive: true });
+    return () => window.removeEventListener("resize", check);
   }, []);
 
   useEffect(() => {
@@ -108,7 +116,7 @@ export default function Nav() {
           <a
             href="#"
             className="flex justify-start min-[1152px]:justify-center py-2"
-            style={{ marginTop: "-5px", marginBottom: scrolled ? "-3px" : "-100px", transition: "margin-bottom 0.3s ease-in-out" }}
+            style={{ marginTop: "-5px", marginBottom: isDesktop ? (scrolled ? "-3px" : "-100px") : "0", transition: "margin-bottom 0.3s ease-in-out" }}
             aria-label="Cathaleya Souvenir"
           >
             <Image
