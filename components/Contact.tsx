@@ -28,7 +28,7 @@ export default function Contact() {
             </p>
 
             <a
-              href="https://m.me/regielyn.ugay"
+              href="https://www.messenger.com/t/regielyn.ugay"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-[10px] mb-9 font-[family-name:var(--font-montserrat)] font-semibold text-[11px] tracking-[0.18em] uppercase text-[#FFF8F2] hover:text-[#D8B26E] transition-colors group"

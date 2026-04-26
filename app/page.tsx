@@ -29,7 +29,7 @@ export default function Home() {
 
       {/* Floating Messenger button */}
       <a
-        href="https://m.me/regielyn.ugay"
+        href="https://www.messenger.com/t/regielyn.ugay"
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat with us on Messenger"
