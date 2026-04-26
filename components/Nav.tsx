@@ -75,7 +75,7 @@ export default function Nav() {
     <>
       <header className="bg-[#FFF8F2] border-b border-[rgba(31,31,31,0.07)] sticky top-0 z-30 backdrop-blur-sm">
         <div
-          className={`max-w-[1280px] mx-auto px-10 grid grid-cols-[1fr_auto_1fr] gap-x-10 items-center transition-[padding] duration-300 ease-in-out ${
+          className={`max-w-[1280px] mx-auto px-10 grid grid-cols-[auto_1fr] min-[1152px]:grid-cols-[1fr_auto_1fr] gap-x-4 min-[1152px]:gap-x-10 items-center transition-[padding] duration-300 ease-in-out ${
             scrolled ? "py-0" : "py-[22px]"
           }`}
         >
@@ -104,10 +104,10 @@ export default function Nav() {
             </span>
           </button>
 
-          {/* Logo — center column */}
+          {/* Logo — left on mobile, centered on 1152px+ */}
           <a
             href="#"
-            className="flex justify-center py-2"
+            className="flex justify-start min-[1152px]:justify-center py-2"
             style={{ marginTop: "-5px", marginBottom: scrolled ? "-3px" : "-100px", transition: "margin-bottom 0.3s ease-in-out" }}
             aria-label="Cathaleya Souvenir"
           >
@@ -118,7 +118,9 @@ export default function Nav() {
               height={120}
               className={[
                 "rounded-[8px] object-contain transition-all duration-300 ease-in-out",
-                scrolled ? "w-[72px] h-[72px]" : "w-[110px] h-[110px]",
+                scrolled
+                  ? "w-[56px] h-[56px] min-[1152px]:w-[72px] min-[1152px]:h-[72px]"
+                  : "w-[72px] h-[72px] min-[1152px]:w-[110px] min-[1152px]:h-[110px]",
               ].join(" ")}
             />
           </a>
