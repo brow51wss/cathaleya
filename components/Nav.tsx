@@ -4,13 +4,13 @@ import Image from "next/image";
 import { useEffect, useState } from "react";
 
 const navLinks = [
-  { href: "#",             label: "Home",        section: "top"          },
-  { href: "#occasions",    label: "Occasions",   section: "occasions"    },
-  { href: "#gallery",      label: "Gallery",     section: "gallery"      },
-  { href: "#about",        label: "About",       section: "about"        },
-  { href: "#process",      label: "Process",     section: "process"      },
-  { href: "#testimonials", label: "Reviews",     section: "testimonials" },
-  { href: "#contact",      label: "Contact",     section: "contact"      },
+  { href: "/",             label: "Home",        section: "top"          },
+  { href: "/#occasions",   label: "Occasions",   section: "occasions"    },
+  { href: "/#gallery",     label: "Gallery",     section: "gallery"      },
+  { href: "/#about",       label: "About",       section: "about"        },
+  { href: "/#process",     label: "Process",     section: "process"      },
+  { href: "/#testimonials",label: "Reviews",     section: "testimonials" },
+  { href: "/#contact",     label: "Contact",     section: "contact"      },
 ];
 
 export default function Nav() {
@@ -114,7 +114,7 @@ export default function Nav() {
 
           {/* Logo — left on mobile, centered on 1152px+ */}
           <a
-            href="#"
+            href="/"
             className="flex justify-start min-[1152px]:justify-center py-2"
             style={{ marginTop: "-5px", marginBottom: isDesktop ? (scrolled ? "-3px" : "-100px") : "0", transition: "margin-bottom 0.3s ease-in-out" }}
             aria-label="Cathaleya Souvenir"
@@ -147,7 +147,7 @@ export default function Nav() {
 
         {/* Inquire Now — fixed, never affects nav layout */}
         <a
-          href="#contact"
+          href="/#contact"
           className={`fixed right-0 z-50 inline-flex items-center gap-[10px] font-[family-name:var(--font-montserrat)] font-semibold text-[11px] tracking-[0.2em] uppercase px-[22px] py-[13px] bg-[#C62839] text-white hover:bg-[#A41D2D] transition-all duration-300 cursor-pointer ${
             scrolled ? "top-[14px]" : isDesktop ? "top-[8px]" : "top-[40px]"
           }`}
@@ -211,7 +211,7 @@ export default function Nav() {
         {/* CTA at bottom */}
         <div className="px-6 py-6 border-t border-[rgba(31,31,31,0.07)]">
           <a
-            href="#contact"
+            href="/#contact"
             onClick={() => setMenuOpen(false)}
             className="flex items-center justify-center gap-[10px] font-[family-name:var(--font-montserrat)] font-semibold text-[11px] tracking-[0.2em] uppercase px-[22px] py-[14px] bg-[#C62839] text-white hover:bg-[#A41D2D] transition-colors cursor-pointer"
           >

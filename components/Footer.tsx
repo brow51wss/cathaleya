@@ -34,10 +34,10 @@ export default function Footer() {
               Explore
             </h5>
             <ul className="flex flex-col gap-[11px] list-none m-0 p-0">
-              {["#occasions", "#gallery", "#about", "#testimonials", "#contact"].map((href) => (
+              {["/#occasions", "/#gallery", "/#about", "/#testimonials", "/#contact"].map((href) => (
                 <li key={href}>
                   <a href={href} className="hover:text-[#D8B26E] transition-colors capitalize">
-                    {href.replace("#", "")}
+                    {href.replace("/#", "")}
                   </a>
                 </li>
               ))}
