@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 const StarOrnament = () => (
   <svg viewBox="0 0 24 24" fill="currentColor" className="w-[14px] h-[14px]">
@@ -81,6 +82,17 @@ export default function Footer() {
             <div className="h-px w-6 bg-[#D8B26E] opacity-60" />
           </div>
           <span>Personalized · Thoughtful · Timeless</span>
+        </div>
+
+        {/* Legal links */}
+        <div className="mt-4 flex justify-center items-center gap-6 font-[family-name:var(--font-montserrat)] text-[10px] tracking-[0.16em] uppercase text-[rgba(255,248,242,0.35)]">
+          <Link href="/privacy-policy" className="hover:text-[rgba(255,248,242,0.6)] transition-colors">
+            Privacy Policy
+          </Link>
+          <span className="text-[rgba(255,248,242,0.2)]">·</span>
+          <Link href="/terms-of-use" className="hover:text-[rgba(255,248,242,0.6)] transition-colors">
+            Terms of Use
+          </Link>
         </div>
 
         <div className="mt-4 text-center font-[family-name:var(--font-montserrat)] text-[10px] tracking-[0.14em] text-[rgba(255,248,242,0.3)]">

@@ -1,0 +1,237 @@
+---
+description: Cathaleya Souvenir brand guide — enforces consistent colors, typography, spacing, UI patterns, and tone across all pages and sections.
+alwaysApply: true
+---
+
+# Cathaleya Souvenir — Brand Guide
+
+Whenever a new section, page, or component is added, strictly follow this guide. Do not invent new colors, fonts, or UI patterns not listed here.
+
+---
+
+## Brand Identity
+
+- **Full name:** Cathaleya Souvenir / Cathaleya Souvenir Shop
+- **Tagline:** "Personalized · Thoughtful · Timeless"
+- **Eyebrow strap:** "Personalized Souvenirs · Est. 2021"
+- **Origin:** Sta. Cruz, Manila — Proudly Filipino-made
+- **Logo:** `/images/logo.png` — always use Next `Image`, `rounded-[8px]`, `object-contain`
+- **Emphasis pattern:** Italicized key words use **Dancing Script** rendered as `<em className="not-italic font-[...var(--font-dancing)] text-[#C62839]">` on light backgrounds; use `text-[#D8B26E]` (gold) on dark backgrounds.
+
+---
+
+## Color Palette
+
+Use **only** these colors. Always use the exact hex or CSS variable — no approximations.
+
+| Token | CSS Var | Hex | Usage |
+|-------|---------|-----|-------|
+| Red (primary) | `var(--red)` | `#C62839` | CTAs, active states, eyebrow labels, accent text |
+| Red deep (hover) | `var(--red-deep)` | `#A41D2D` | Hover state of red buttons |
+| Blush | `var(--blush)` | `#F5E3E0` | Image placeholder bg, hero radial gradient base |
+| Ivory | `var(--ivory)` | `#FFF8F2` | Page/section background (light), card bg, lightbox label |
+| Ivory 2 | `var(--ivory-2)` | `#FBF1E8` | Gradient end (About), alternate light bg |
+| Charcoal | `var(--charcoal)` | `#1F1F1F` | Body text, dark section bg (Contact), border base |
+| Taupe | `var(--taupe)` | `#B89A8A` | Avatar placeholder bg |
+| Gold | `var(--gold)` | `#D8B26E` | Accent on dark sections, ornament lines, focus states |
+| Muted | `var(--muted)` | `#6B5E55` | Body copy on light bg, pill/filter inactive text |
+| Footer bg | — | `#171717` | Footer only |
+| Topbar bg | — | `#1F1F1F` | Topbar only |
+| Line | `var(--line)` | `rgba(31,31,31,0.12)` | Borders on light bg (standard) |
+| Line soft | `var(--line-soft)` | `rgba(31,31,31,0.07)` | Borders on light bg (subtle cards) |
+
+**Overlays:** `bg-black/40`, `bg-black/85` + `backdrop-blur-sm`. Never use other opacity values.
+
+**Gradients (defined patterns only):**
+- About section: `bg-gradient-to-b from-[#FFF8F2] to-[#FBF1E8]`
+- Hero blush radial: `bg-[radial-gradient(ellipse_at_center,#F5E3E0_0%,transparent_65%)]`
+- Contact image overlay: `bg-gradient-to-r from-[#1F1F1F] to-transparent w-[35%]`
+
+---
+
+## Typography
+
+Four fonts only — loaded via `next/font` in `layout.tsx`.
+
+| Font | CSS Var | Weights | Role |
+|------|---------|---------|------|
+| **Bebas Neue** | `var(--font-bebas)` | 400 | All display headings (h1–h4 section titles) |
+| **Dancing Script** | `var(--font-dancing)` | 400–700 | Decorative emphasis, blockquotes, tags |
+| **Montserrat** | `var(--font-montserrat)` | 500, 600, 700 | Eyebrow labels, nav links, button text, captions, small UI |
+| **Poppins** | `var(--font-poppins)` | 300, 400, 500, 600 | Body copy, inputs, h4 (content headings) |
+
+**Base:** Poppins 300 / 16px / `line-height: 1.65` / `color: var(--charcoal)` / `background: var(--ivory)`
+
+### Heading Scale
+
+| Level | Font | Size (desktop → mobile) | Weight | Notes |
+|-------|------|--------------------------|--------|-------|
+| h1 | Bebas Neue | `74px` → `56px` → `42px` | medium | `leading-[1.02]`, `tracking-[-0.015em]` |
+| h2 | Bebas Neue | `54px` → `36px` | medium | `leading-[1.05–1.08]` |
+| h3 | Bebas Neue | `24px` | medium | `leading-[1.15]` (cards) |
+| h4 (section) | Bebas Neue | `26px` | medium | Process step headings |
+| h4 (content) | Poppins | `18px` | medium | About feature labels |
+| h5 | Montserrat | `11px` | semibold | `tracking-[0.22em]`, `uppercase` — column headers, footer |
+
+### Eyebrow / Section Label (repeated pattern)
+```
+Montserrat font-semibold text-[11px] tracking-[0.22em] uppercase text-[#C62839]
+```
+On dark backgrounds: `text-[#D8B26E]`
+
+### Body Copy
+- Standard: `text-base text-[#6B5E55] leading-[1.7]`
+- Lead / hero: `text-[17px]`
+- Small print / captions: `text-[10px]–text-[14px]` Montserrat `tracking-[0.15em–0.25em]`
+
+---
+
+## UI Elements
+
+### Buttons
+
+**Primary (filled red)**
+```
+inline-flex items-center gap-2
+font-[...var(--font-montserrat)] font-semibold text-[11px] tracking-[0.2em] uppercase
+px-[22px] py-[13px] rounded-sm
+bg-[#C62839] text-white border border-transparent
+hover:bg-[#A41D2D] transition-colors
+```
+
+**Secondary (outline dark)**
+```
+inline-flex items-center gap-2
+font-[...var(--font-montserrat)] font-semibold text-[11px] tracking-[0.2em] uppercase
+px-[22px] py-[13px] rounded-sm
+border border-[#1F1F1F] bg-transparent text-[#1F1F1F]
+hover:bg-[#1F1F1F] hover:text-[#FFF8F2] transition-colors
+```
+
+Arrow decoration on CTAs: `<span className="font-serif translate-y-[-1px]">→</span>`
+
+### Filter Pills
+```
+text-[10px] tracking-[0.2em] uppercase px-5 py-[9px] rounded-sm border transition-all duration-200
+```
+- Active: `bg-[#C62839] border-[#C62839] text-white`
+- Inactive: `border-[rgba(31,31,31,0.2)] text-[#6B5E55] hover:border-[#C62839] hover:text-[#C62839]`
+
+### Cards
+
+**Occasion / feature card (light bg)**
+```
+bg-white border border-[rgba(31,31,31,0.07)] p-[34px_26px]
+hover:-translate-y-[3px] hover:shadow-[0_24px_40px_-28px_rgba(31,31,31,0.25)] hover:border-[#C62839]
+transition-all duration-[250ms]
+```
+
+**Testimonial card**
+```
+bg-[#FFF8F2] p-[38px_32px] border border-[rgba(31,31,31,0.06)]
+```
+
+**Info / tag card (hero-style)**
+```
+bg-[#FFF8F2] p-[18px_22px] border border-[rgba(31,31,31,0.12)] max-w-[230px]
+shadow-[0_18px_40px_-24px_rgba(31,31,31,0.25)]
+```
+
+### Inputs (dark contact panel)
+```
+bg-transparent border-0 border-b border-[rgba(255,248,242,0.25)]
+font-[...var(--font-poppins)] text-[14px]
+focus:border-[#D8B26E] transition-colors
+```
+Labels: `font-[...var(--font-montserrat)] text-[10px] tracking-[0.2em] uppercase text-[rgba(255,248,242,0.6)]`
+
+### Navigation
+- Sticky header: `bg-[#FFF8F2] border-b border-[rgba(31,31,31,0.07)] z-30 backdrop-blur-sm`
+- Links: Montserrat `text-[12px] tracking-[0.18em] uppercase gap-[34px]`
+- Active link: `text-[#C62839]` + `after:h-[2px] after:bg-[#C62839] after:rounded-full`
+- Mobile drawer: `w-[300px] bg-[#FFF8F2] shadow-2xl`
+
+### Image tiles / Gallery
+- Placeholder bg: `bg-[#F5E3E0]`
+- Hover scale: `group-hover:scale-[1.04] transition-transform duration-[600ms]`
+- Label chip: `bg-[rgba(255,248,242,0.94)] font-[...var(--font-montserrat)] text-[10px] tracking-[0.18em] uppercase font-semibold`
+
+### Lightbox / Modal
+- `fixed inset-0 z-[100] bg-black/85 backdrop-blur-sm`
+- Controls: `rounded-full bg-white/10 hover:bg-white/25 w-11 h-11`
+
+### Ornament / Divider (section headers)
+- Gold horizontal rule `bg-[#D8B26E]` at ~60% opacity + inline `StarOrnament` SVG `w-[14px] h-[14px]`
+
+---
+
+## Layout & Spacing
+
+**Max content width:** `max-w-[1280px] mx-auto px-10` — use on every section wrapper.
+
+**Narrow columns:**
+- Section intro copy: `max-w-[680px] mx-auto`
+- Text + stat blocks: `max-w-[520px]`
+- Contact blurb: `max-w-[440px]`
+- Footer blurb: `max-w-[320px]`
+
+**Section vertical padding:** `py-[110px]` or `py-[120px]` (standard). Use `py-[70px] pb-[90px]` only for hero.
+
+**Breakpoints:** `max-[1100px]`, `max-[720px]`, `min-[1152px]` — avoid Tailwind `sm:/md:/lg:` unless matching these.
+
+---
+
+## Border Radius
+
+| Value | Use |
+|-------|-----|
+| `rounded-sm` | All buttons, filter pills |
+| `rounded-[8px]` | Logo image |
+| `rounded-full` | FABs, avatars, lightbox controls, nav active pill, dot separators |
+
+---
+
+## Shadows
+
+| Context | Value |
+|---------|-------|
+| About hero image | `shadow-[0_30px_60px_-30px_rgba(31,31,31,0.4)]` |
+| Occasion card (hover) | `hover:shadow-[0_24px_40px_-28px_rgba(31,31,31,0.25)]` |
+| Hero tag card | `shadow-[0_18px_40px_-24px_rgba(31,31,31,0.25)]` |
+| Hero product images | `drop-shadow-[0_30px_40px_rgba(31,31,31,0.25)]` |
+| Mobile drawer | `shadow-2xl` |
+| Messenger FAB | `shadow-[0_4px_20px_rgba(10,124,255,0.45)]` |
+
+---
+
+## Animations & Transitions
+
+- **Color only:** `transition-colors duration-200` / `duration-300`
+- **All props:** `transition-all duration-300 ease-in-out` (drawer, header scroll state)
+- **Card lift:** `hover:-translate-y-[3px]`
+- **Image scale:** `group-hover:scale-[1.04] transition-transform duration-[600ms]`
+- **FAB scale:** `hover:scale-110 transition-all duration-200`
+- **Opacity fade:** `transition-opacity duration-200` / `duration-300`
+- No `framer-motion` or custom `@keyframes` — use Tailwind utilities only.
+
+---
+
+## Tone & Copy
+
+- **Warm, celebratory, trust-focused:** "meaningful moments," "crafted with care," "lasting impression"
+- **Reassurance:** "within 24 hours," "on time," "on-brand," "no pressure — just thoughtful suggestions"
+- **Social proof:** "800+", "5.0★", "Est. 2021", "Proudly Filipino-made"
+- **Bilingual:** English primary; occasional Taglish in testimonials is acceptable
+- **Process clarity:** keep copy scannable — short sentences, step-based structure
+
+---
+
+## Anti-patterns (never do)
+
+- ❌ Do not use fonts outside the four defined families
+- ❌ Do not use colors not listed in the palette table above
+- ❌ Do not use `lg:` / `sm:` / `md:` breakpoints that don't match the project's `max-[720px]` / `max-[1100px]` convention
+- ❌ Do not use `framer-motion` or external animation libraries
+- ❌ Do not create new shadow values — use one from the table above
+- ❌ Do not add rounded values other than `rounded-sm`, `rounded-[8px]`, `rounded-full`
+- ❌ Do not break the `max-w-[1280px] mx-auto px-10` content container pattern
