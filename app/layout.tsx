@@ -31,6 +31,7 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://www.cathaleyasouvenir.com"),
   title: "Cathaleya Souvenir — Personalized Souvenirs & Keepsakes, Made with Heart",
   description:
     "From weddings and baptisms to corporate events and milestone celebrations — we craft custom souvenirs that feel personal, look elegant, and leave a lasting impression on every guest.",
