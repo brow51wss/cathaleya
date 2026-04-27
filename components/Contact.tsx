@@ -13,11 +13,20 @@ export default function Contact() {
     setLoading(true);
     setError(false);
 
+    const form = e.currentTarget;
+    const data = {
+      name:       (form.elements.namedItem("name")       as HTMLInputElement).value,
+      email:      (form.elements.namedItem("email")      as HTMLInputElement).value,
+      event_type: (form.elements.namedItem("event_type") as HTMLSelectElement).value,
+      quantity:   (form.elements.namedItem("quantity")   as HTMLInputElement).value,
+      message:    (form.elements.namedItem("message")    as HTMLTextAreaElement).value,
+    };
+
     try {
-      const res = await fetch("https://formsubmit.co/ajax/cathaleyasouvenir@gmail.com", {
-        method: "POST",
-        headers: { Accept: "application/json" },
-        body: new FormData(e.currentTarget),
+      const res = await fetch("/api/contact", {
+        method:  "POST",
+        headers: { "Content-Type": "application/json" },
+        body:    JSON.stringify(data),
       });
 
       if (res.ok) {
@@ -68,10 +77,6 @@ export default function Contact() {
               </div>
             ) : (
               <form onSubmit={handleSubmit} className="grid grid-cols-2 gap-[14px]">
-                {/* Formsubmit config — hidden */}
-                <input type="hidden" name="_captcha" value="false" />
-                <input type="hidden" name="_subject" value="New Inquiry — Cathaleya Souvenir" />
-                <input type="hidden" name="_template" value="table" />
 
                 <div>
                   <label className="block font-[family-name:var(--font-montserrat)] text-[10px] tracking-[0.2em] uppercase text-[rgba(255,248,242,0.6)] mb-2">
