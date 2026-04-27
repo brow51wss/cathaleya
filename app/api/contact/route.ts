@@ -16,7 +16,7 @@ export async function POST(req: NextRequest) {
     }
 
     // Notification email to the business
-    await resend.emails.send({
+    const { error: notifyError } = await resend.emails.send({
       from: FROM_ADDRESS,
       to: BUSINESS_EMAIL,
       replyTo: email,
@@ -36,8 +36,13 @@ export async function POST(req: NextRequest) {
       `,
     });
 
+    if (notifyError) {
+      console.error("[contact/route] notify send failed:", notifyError);
+      return NextResponse.json({ error: notifyError.message }, { status: 500 });
+    }
+
     // Confirmation email to the submitter
-    await resend.emails.send({
+    const { error: confirmError } = await resend.emails.send({
       from: FROM_ADDRESS,
       to: email,
       subject: "We got your inquiry — Cathaleya Souvenir",
@@ -65,9 +70,14 @@ export async function POST(req: NextRequest) {
       `,
     });
 
+    if (confirmError) {
+      console.error("[contact/route] confirmation send failed:", confirmError);
+      // Notification already succeeded — don't surface this as a full failure
+    }
+
     return NextResponse.json({ ok: true });
   } catch (err) {
-    console.error("[contact/route]", err);
+    console.error("[contact/route] unexpected error:", err);
     return NextResponse.json({ error: "Failed to send email." }, { status: 500 });
   }
 }
