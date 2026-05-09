@@ -78,7 +78,14 @@ export default function Footer() {
                   className="hover:text-[#D8B26E] transition-colors"
                 >0950&nbsp;341&nbsp;6819</TrackedLink>
               </li>
-              <li><a href="mailto:hello@cathaleyasouvenir.com" className="hover:text-[#D8B26E] transition-colors">hello@cathaleyasouvenir.com</a></li>
+              <li>
+                <TrackedLink
+                  href="mailto:hello@cathaleyasouvenir.com"
+                  eventName="email_click"
+                  eventParams={{ click_source: "footer" }}
+                  className="hover:text-[#D8B26E] transition-colors"
+                >hello@cathaleyasouvenir.com</TrackedLink>
+              </li>
               <li>
                 <a href="https://www.facebook.com/regielyn.ugay" target="_blank" rel="noopener noreferrer" className="hover:text-[#D8B26E] transition-colors">
                   Facebook

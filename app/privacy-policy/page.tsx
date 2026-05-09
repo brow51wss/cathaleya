@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
+import TrackedLink from "@/components/TrackedLink";
 
 export const metadata: Metadata = {
   title: "Privacy Policy — Cathaleya Souvenir",
@@ -66,12 +67,14 @@ export default function PrivacyPolicy() {
             </p>
             <p>
               For any privacy-related questions, you may reach us at{" "}
-              <a
+              <TrackedLink
                 href="mailto:hello@cathaleyasouvenir.com"
+                eventName="email_click"
+                eventParams={{ click_source: "privacy_policy" }}
                 className="text-[#C62839] hover:text-[#A41D2D] transition-colors underline underline-offset-2"
               >
                 hello@cathaleyasouvenir.com
-              </a>{" "}
+              </TrackedLink>{" "}
               or call us at 0916 697 3667.
             </p>
           </Section>
@@ -230,12 +233,14 @@ export default function PrivacyPolicy() {
             </ul>
             <p>
               To exercise any of these rights, please contact us directly at{" "}
-              <a
+              <TrackedLink
                 href="mailto:hello@cathaleyasouvenir.com"
+                eventName="email_click"
+                eventParams={{ click_source: "privacy_policy" }}
                 className="text-[#C62839] hover:text-[#A41D2D] transition-colors underline underline-offset-2"
               >
                 hello@cathaleyasouvenir.com
-              </a>
+              </TrackedLink>
               .
             </p>
           </Section>
@@ -292,12 +297,14 @@ export default function PrivacyPolicy() {
             <ul className="list-none pl-0 flex flex-col gap-2">
               <li>
                 <strong className="text-[#1F1F1F] font-medium">Email:</strong>{" "}
-                <a
+                <TrackedLink
                   href="mailto:hello@cathaleyasouvenir.com"
+                  eventName="email_click"
+                  eventParams={{ click_source: "privacy_policy" }}
                   className="text-[#C62839] hover:text-[#A41D2D] transition-colors underline underline-offset-2"
                 >
                   hello@cathaleyasouvenir.com
-                </a>
+                </TrackedLink>
               </li>
               <li>
                 <strong className="text-[#1F1F1F] font-medium">Phone:</strong>{" "}

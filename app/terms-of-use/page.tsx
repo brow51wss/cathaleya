@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Nav from "@/components/Nav";
 import Footer from "@/components/Footer";
+import TrackedLink from "@/components/TrackedLink";
 
 export const metadata: Metadata = {
   title: "Terms of Use — Cathaleya Souvenir",
@@ -279,12 +280,14 @@ export default function TermsOfUse() {
             <ul className="list-none pl-0 flex flex-col gap-2">
               <li>
                 <strong className="text-[#1F1F1F] font-medium">Email:</strong>{" "}
-                <a
+                <TrackedLink
                   href="mailto:hello@cathaleyasouvenir.com"
+                  eventName="email_click"
+                  eventParams={{ click_source: "terms_of_use" }}
                   className="text-[#C62839] hover:text-[#A41D2D] transition-colors underline underline-offset-2"
                 >
                   hello@cathaleyasouvenir.com
-                </a>
+                </TrackedLink>
               </li>
               <li>
                 <strong className="text-[#1F1F1F] font-medium">Phone:</strong>{" "}
