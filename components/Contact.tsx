@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { FormEvent, useState } from "react";
+import { trackEvent } from "@/lib/analytics";
 
 export default function Contact() {
   const [submitted, setSubmitted] = useState(false);
@@ -62,6 +63,9 @@ export default function Contact() {
               href="https://www.messenger.com/t/regielyn.ugay"
               target="_blank"
               rel="noopener noreferrer"
+              onClick={() =>
+                trackEvent("messenger_click", { click_source: "contact_section" })
+              }
               className="inline-flex items-center gap-[10px] mb-9 font-[family-name:var(--font-montserrat)] font-semibold text-[11px] tracking-[0.18em] uppercase text-[#FFF8F2] hover:text-[#D8B26E] transition-colors group"
             >
               <span className="flex items-center justify-center w-8 h-8 rounded-full bg-[#0A7CFF] group-hover:bg-[#006AE0] transition-colors shrink-0">
