@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import TrackedLink from "@/components/TrackedLink";
 
 const StarOrnament = () => (
   <svg viewBox="0 0 24 24" fill="currentColor" className="w-[14px] h-[14px]">
@@ -61,8 +62,22 @@ export default function Footer() {
               Get in Touch
             </h5>
             <ul className="flex flex-col gap-[11px] list-none m-0 p-0">
-              <li><a href="tel:+639166973667" className="hover:text-[#D8B26E] transition-colors">0916&nbsp;697&nbsp;3667</a></li>
-              <li><a href="tel:+639503416819" className="hover:text-[#D8B26E] transition-colors">0950&nbsp;341&nbsp;6819</a></li>
+              <li>
+                <TrackedLink
+                  href="tel:+639166973667"
+                  eventName="phone_click"
+                  eventParams={{ phone_number: "+639166973667", click_source: "footer" }}
+                  className="hover:text-[#D8B26E] transition-colors"
+                >0916&nbsp;697&nbsp;3667</TrackedLink>
+              </li>
+              <li>
+                <TrackedLink
+                  href="tel:+639503416819"
+                  eventName="phone_click"
+                  eventParams={{ phone_number: "+639503416819", click_source: "footer" }}
+                  className="hover:text-[#D8B26E] transition-colors"
+                >0950&nbsp;341&nbsp;6819</TrackedLink>
+              </li>
               <li><a href="mailto:hello@cathaleyasouvenir.com" className="hover:text-[#D8B26E] transition-colors">hello@cathaleyasouvenir.com</a></li>
               <li>
                 <a href="https://www.facebook.com/regielyn.ugay" target="_blank" rel="noopener noreferrer" className="hover:text-[#D8B26E] transition-colors">
