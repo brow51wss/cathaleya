@@ -20,6 +20,7 @@ export default function Contact() {
       event_type: (form.elements.namedItem("event_type") as HTMLSelectElement).value,
       quantity:   (form.elements.namedItem("quantity")   as HTMLInputElement).value,
       message:    (form.elements.namedItem("message")    as HTMLTextAreaElement).value,
+      _hp:        (form.elements.namedItem("_hp")        as HTMLInputElement).value,
     };
 
     try {
@@ -78,6 +79,16 @@ export default function Contact() {
             ) : (
               <form onSubmit={handleSubmit} className="grid grid-cols-2 gap-[14px]">
 
+                {/* Honeypot — hidden from real users, bots fill it automatically */}
+                <input
+                  type="text"
+                  name="_hp"
+                  tabIndex={-1}
+                  autoComplete="off"
+                  aria-hidden="true"
+                  style={{ display: "none" }}
+                />
+
                 <div>
                   <label className="block font-[family-name:var(--font-montserrat)] text-[10px] tracking-[0.2em] uppercase text-[rgba(255,248,242,0.6)] mb-2">
                     Your Name
@@ -86,6 +97,7 @@ export default function Contact() {
                     type="text"
                     name="name"
                     required
+                    maxLength={100}
                     placeholder="Juan Dela Cruz"
                     className="w-full bg-transparent border-0 border-b border-[rgba(255,248,242,0.25)] text-[#FFF8F2] font-[family-name:var(--font-poppins)] text-[14px] pb-2 outline-none focus:border-[#D8B26E] transition-colors placeholder:text-[rgba(255,248,242,0.3)]"
                   />
@@ -98,6 +110,7 @@ export default function Contact() {
                     type="email"
                     name="email"
                     required
+                    maxLength={254}
                     placeholder="you@example.com"
                     className="w-full bg-transparent border-0 border-b border-[rgba(255,248,242,0.25)] text-[#FFF8F2] font-[family-name:var(--font-poppins)] text-[14px] pb-2 outline-none focus:border-[#D8B26E] transition-colors placeholder:text-[rgba(255,248,242,0.3)]"
                   />
@@ -130,6 +143,7 @@ export default function Contact() {
                   <input
                     type="text"
                     name="quantity"
+                    maxLength={100}
                     placeholder="e.g. 150 pcs"
                     className="w-full bg-transparent border-0 border-b border-[rgba(255,248,242,0.25)] text-[#FFF8F2] font-[family-name:var(--font-poppins)] text-[14px] pb-2 outline-none focus:border-[#D8B26E] transition-colors placeholder:text-[rgba(255,248,242,0.3)]"
                   />
@@ -140,6 +154,7 @@ export default function Contact() {
                   </label>
                   <textarea
                     name="message"
+                    maxLength={2000}
                     placeholder="Theme, colors, target date, anything else we should know..."
                     rows={3}
                     className="w-full bg-transparent border-0 border-b border-[rgba(255,248,242,0.25)] text-[#FFF8F2] font-[family-name:var(--font-poppins)] text-[14px] pb-2 outline-none focus:border-[#D8B26E] transition-colors resize-y placeholder:text-[rgba(255,248,242,0.3)]"
