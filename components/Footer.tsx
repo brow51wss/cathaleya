@@ -12,7 +12,7 @@ export default function Footer() {
   return (
     <footer className="bg-[#171717] text-[rgba(255,248,242,0.7)] pt-20 pb-[30px] text-[13px]">
       <div className="max-w-[1280px] mx-auto px-10">
-        <div className="grid grid-cols-[1.4fr_1fr_1fr_1fr] gap-[60px] mb-[60px] max-[1100px]:grid-cols-2 max-[1100px]:gap-10 max-[720px]:grid-cols-1">
+        <div className="grid grid-cols-[1.4fr_1fr_1fr] gap-[60px] mb-[60px] max-[1100px]:grid-cols-2 max-[1100px]:gap-10 max-[720px]:grid-cols-1">
           {/* Brand */}
           <div>
             <div className="mb-[18px]">
@@ -45,17 +45,6 @@ export default function Footer() {
             </ul>
           </div>
 
-          {/* Visit */}
-          <div>
-            <h5 className="font-[family-name:var(--font-montserrat)] text-[11px] tracking-[0.22em] uppercase text-[#FFF8F2] mb-[22px] font-semibold">
-              Visit
-            </h5>
-            <ul className="flex flex-col gap-[11px] list-none m-0 p-0">
-              <li>Brgy. 310, 985 Quezon Blvd.<br />Sta. Cruz, Manila</li>
-              <li>Almar Book Store &amp; General Merch.<br />1819 Recto Ave., Sampaloc, Manila</li>
-            </ul>
-          </div>
-
           {/* Get in Touch */}
           <div>
             <h5 className="font-[family-name:var(--font-montserrat)] text-[11px] tracking-[0.22em] uppercase text-[#FFF8F2] mb-[22px] font-semibold">
@@ -64,32 +53,11 @@ export default function Footer() {
             <ul className="flex flex-col gap-[11px] list-none m-0 p-0">
               <li>
                 <TrackedLink
-                  href="tel:+639166973667"
-                  eventName="phone_click"
-                  eventParams={{ phone_number: "+639166973667", click_source: "footer" }}
-                  className="hover:text-[#D8B26E] transition-colors"
-                >0916&nbsp;697&nbsp;3667</TrackedLink>
-              </li>
-              <li>
-                <TrackedLink
-                  href="tel:+639503416819"
-                  eventName="phone_click"
-                  eventParams={{ phone_number: "+639503416819", click_source: "footer" }}
-                  className="hover:text-[#D8B26E] transition-colors"
-                >0950&nbsp;341&nbsp;6819</TrackedLink>
-              </li>
-              <li>
-                <TrackedLink
                   href="mailto:hello@cathaleyasouvenir.com"
                   eventName="email_click"
                   eventParams={{ click_source: "footer" }}
                   className="hover:text-[#D8B26E] transition-colors"
                 >hello@cathaleyasouvenir.com</TrackedLink>
-              </li>
-              <li>
-                <a href="https://www.facebook.com/regielyn.ugay" target="_blank" rel="noopener noreferrer" className="hover:text-[#D8B26E] transition-colors">
-                  Facebook
-                </a>
               </li>
             </ul>
           </div>

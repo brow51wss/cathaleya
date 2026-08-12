@@ -100,6 +100,7 @@ export default function Nav() {
 
           {/* Burger button — visible below 1152px, sits in left column */}
           <button
+            type="button"
             onClick={() => setMenuOpen((v) => !v)}
             className="min-[1152px]:hidden flex items-center justify-start w-10 h-10 text-[#1F1F1F] cursor-pointer"
             aria-label={menuOpen ? "Close menu" : "Open menu"}

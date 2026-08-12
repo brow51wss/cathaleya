@@ -74,8 +74,7 @@ export default function PrivacyPolicy() {
                 className="text-[#C62839] hover:text-[#A41D2D] transition-colors underline underline-offset-2"
               >
                 hello@cathaleyasouvenir.com
-              </TrackedLink>{" "}
-              or call us at 0916 697 3667.
+              </TrackedLink>.
             </p>
           </Section>
 
@@ -305,12 +304,6 @@ export default function PrivacyPolicy() {
                 >
                   hello@cathaleyasouvenir.com
                 </TrackedLink>
-              </li>
-              <li>
-                <strong className="text-[#1F1F1F] font-medium">Phone:</strong>{" "}
-                <a href="tel:+639166973667" className="text-[#C62839] hover:text-[#A41D2D] transition-colors underline underline-offset-2">
-                  0916 697 3667
-                </a>
               </li>
               <li>
                 <strong className="text-[#1F1F1F] font-medium">Address:</strong>{" "}

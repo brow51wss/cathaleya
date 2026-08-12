@@ -2,8 +2,6 @@
 
 import Image from "next/image";
 import { FormEvent, useState } from "react";
-import { trackEvent } from "@/lib/analytics";
-
 export default function Contact() {
   const [submitted, setSubmitted] = useState(false);
   const [loading,   setLoading]   = useState(false);
@@ -58,23 +56,6 @@ export default function Contact() {
             <p className="text-[rgba(255,248,242,0.72)] text-[15px] leading-[1.7] mb-6 max-w-[440px]">
               Share a few details and we&apos;ll send you ideas, mockups, and a quote within one business day. No pressure — just thoughtful suggestions tailored to your event.
             </p>
-
-            <a
-              href="https://www.messenger.com/t/regielyn.ugay"
-              target="_blank"
-              rel="noopener noreferrer"
-              onClick={() =>
-                trackEvent("messenger_click", { click_source: "contact_section" })
-              }
-              className="inline-flex items-center gap-[10px] mb-9 font-[family-name:var(--font-montserrat)] font-semibold text-[11px] tracking-[0.18em] uppercase text-[#FFF8F2] hover:text-[#D8B26E] transition-colors group"
-            >
-              <span className="flex items-center justify-center w-8 h-8 rounded-full bg-[#0A7CFF] group-hover:bg-[#006AE0] transition-colors shrink-0">
-                <svg viewBox="0 0 24 24" fill="white" className="w-[18px] h-[18px]">
-                  <path d="M12 2C6.477 2 2 6.145 2 11.25c0 2.84 1.3 5.383 3.352 7.14V22l3.13-1.72C9.462 20.5 10.71 20.7 12 20.7c5.523 0 10-4.145 10-9.25S17.523 2 12 2zm1.056 12.458-2.539-2.708-4.955 2.708 5.45-5.791 2.602 2.708 4.892-2.708-5.45 5.791z" />
-                </svg>
-              </span>
-              Chat with us on Messenger
-            </a>
 
             {submitted ? (
               <div className="font-[family-name:var(--font-dancing)] text-[22px] text-[#D8B26E] leading-[1.5]">
@@ -174,7 +155,7 @@ export default function Contact() {
                   </button>
                   {error && (
                     <p className="text-[rgba(255,248,242,0.6)] text-[13px]">
-                      Something went wrong. Please try again or message us on Messenger.
+                      Something went wrong. Please try again or email us at hello@cathaleyasouvenir.com.
                     </p>
                   )}
                 </div>

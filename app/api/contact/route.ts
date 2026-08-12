@@ -160,7 +160,6 @@ export async function POST(req: NextRequest) {
               <tr><td style="padding:8px 0;border-bottom:1px solid #eee;color:#888;font-size:13px">Quantity</td><td style="padding:8px 0;border-bottom:1px solid #eee">${safeQuantity}</td></tr>
               <tr><td style="padding:8px 0;color:#888;font-size:13px;vertical-align:top">Message</td><td style="padding:8px 0;white-space:pre-wrap">${safeMessage}</td></tr>
             </table>
-            <p style="margin:0 0 8px">In the meantime, feel free to chat with us on <a href="https://www.messenger.com/t/regielyn.ugay" style="color:#C62839">Messenger</a> for faster replies.</p>
             <p style="margin:24px 0 0;color:#888;font-size:13px">With love,<br>The Cathaleya Team</p>
           </td></tr>
           <tr><td style="background:#F5EDE0;padding:20px 32px;text-align:center;color:#888;font-size:12px">

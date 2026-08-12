@@ -290,12 +290,6 @@ export default function TermsOfUse() {
                 </TrackedLink>
               </li>
               <li>
-                <strong className="text-[#1F1F1F] font-medium">Phone:</strong>{" "}
-                <a href="tel:+639166973667" className="text-[#C62839] hover:text-[#A41D2D] transition-colors underline underline-offset-2">
-                  0916 697 3667
-                </a>
-              </li>
-              <li>
                 <strong className="text-[#1F1F1F] font-medium">Address:</strong>{" "}
                 Brgy. 310, 985 Quezon Blvd., Sta. Cruz, Manila, Philippines
               </li>
