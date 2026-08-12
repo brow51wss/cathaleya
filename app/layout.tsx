@@ -1,32 +1,36 @@
 import type { Metadata } from "next";
-import { Bebas_Neue, Dancing_Script, Montserrat, Poppins } from "next/font/google";
+import localFont from "next/font/local";
 import CookieConsent from "@/components/CookieConsent";
 import "./globals.css";
 
-const bebasNeue = Bebas_Neue({
-  subsets: ["latin"],
-  weight: ["400"],
+const bebasNeue = localFont({
+  src: "./fonts/BebasNeue-Regular.woff2",
+  weight: "400",
   variable: "--font-bebas",
   display: "swap",
 });
 
-const dancingScript = Dancing_Script({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+const dancingScript = localFont({
+  src: "./fonts/DancingScript-Regular.woff2",
+  weight: "400 700",
   variable: "--font-dancing",
   display: "swap",
 });
 
-const montserrat = Montserrat({
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
+const montserrat = localFont({
+  src: "./fonts/Montserrat-Latin.woff2",
+  weight: "500 700",
   variable: "--font-montserrat",
   display: "swap",
 });
 
-const poppins = Poppins({
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
+const poppins = localFont({
+  src: [
+    { path: "./fonts/Poppins-300.woff2", weight: "300", style: "normal" },
+    { path: "./fonts/Poppins-400.woff2", weight: "400", style: "normal" },
+    { path: "./fonts/Poppins-500.woff2", weight: "500", style: "normal" },
+    { path: "./fonts/Poppins-600.woff2", weight: "600", style: "normal" },
+  ],
   variable: "--font-poppins",
   display: "swap",
 });
