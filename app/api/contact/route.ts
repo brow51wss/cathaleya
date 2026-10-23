@@ -4,7 +4,7 @@ import { Resend } from "resend";
 const resend = new Resend(process.env.RESEND_API_KEY);
 
 const BUSINESS_EMAIL = "hello@cathaleyasouvenir.com";
-const FROM_ADDRESS   = "Cathaleya Souvenir <hello@cathaleyasouvenir.com>";
+const FROM_ADDRESS   = "Camellia Souvenir <hello@cathaleyasouvenir.com>";
 
 // Whitelist — must exactly match the <select> options in Contact.tsx
 const VALID_EVENT_TYPES = new Set([
@@ -145,11 +145,11 @@ export async function POST(req: NextRequest) {
     const { error: confirmError } = await resend.emails.send({
       from:    FROM_ADDRESS,
       to:      email,
-      subject: "We got your inquiry — Cathaleya Souvenir",
+      subject: "We got your inquiry — Camellia Souvenir",
       html: `
         <table style="font-family:sans-serif;font-size:15px;color:#1F1F1F;border-collapse:collapse;width:100%;max-width:600px">
           <tr><td style="background:#1F1F1F;padding:32px;text-align:center">
-            <span style="font-family:Georgia,serif;font-size:26px;color:#D8B26E;letter-spacing:0.04em">Cathaleya Souvenir</span>
+            <span style="font-family:Georgia,serif;font-size:26px;color:#D8B26E;letter-spacing:0.04em">Camellia Souvenir</span>
           </td></tr>
           <tr><td style="padding:40px 32px 24px">
             <p style="margin:0 0 16px">Hi ${safeName},</p>
@@ -160,10 +160,10 @@ export async function POST(req: NextRequest) {
               <tr><td style="padding:8px 0;border-bottom:1px solid #eee;color:#888;font-size:13px">Quantity</td><td style="padding:8px 0;border-bottom:1px solid #eee">${safeQuantity}</td></tr>
               <tr><td style="padding:8px 0;color:#888;font-size:13px;vertical-align:top">Message</td><td style="padding:8px 0;white-space:pre-wrap">${safeMessage}</td></tr>
             </table>
-            <p style="margin:24px 0 0;color:#888;font-size:13px">With love,<br>The Cathaleya Team</p>
+            <p style="margin:24px 0 0;color:#888;font-size:13px">With love,<br>The Camellia Team</p>
           </td></tr>
           <tr><td style="background:#F5EDE0;padding:20px 32px;text-align:center;color:#888;font-size:12px">
-            &copy; ${new Date().getFullYear()} Cathaleya Souvenir. All rights reserved.
+            &copy; ${new Date().getFullYear()} Camellia Souvenir. All rights reserved.
           </td></tr>
         </table>
       `,

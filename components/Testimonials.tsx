@@ -18,7 +18,7 @@ const testimonials = [
     initial: "A",
   },
   {
-    quote: "Sobrang ganda ng baptism keepsake namin para kay baby Jacob — every detail was thoughtful. Thank you Cathaleya!",
+    quote: "Sobrang ganda ng baptism keepsake namin para kay baby Jacob — every detail was thoughtful. Thank you Camellia!",
     name: "Liza dela Cruz",
     role: "Baptism · 2025",
     initial: "L",

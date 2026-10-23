@@ -118,18 +118,19 @@ export default function Nav() {
             href="/"
             className="flex justify-start min-[1152px]:justify-center py-2"
             style={{ marginTop: "-5px", marginBottom: isDesktop ? (scrolled ? "-3px" : "-100px") : "0", transition: "margin-bottom 0.3s ease-in-out" }}
-            aria-label="Cathaleya Souvenir"
+            aria-label="Camellia Souvenir"
           >
             <Image
-              src="/images/logo.png"
-              alt="Cathaleya Souvenir Shop"
-              width={120}
+              src="/images/camellia.webp"
+              alt="Camellia Souvenir Shop"
+              width={240}
               height={120}
+              priority
               className={[
                 "rounded-[8px] object-contain transition-all duration-300 ease-in-out",
                 scrolled
-                  ? "w-[56px] h-[56px] min-[1152px]:w-[72px] min-[1152px]:h-[72px]"
-                  : "w-[72px] h-[72px] min-[1152px]:w-[110px] min-[1152px]:h-[110px]",
+                  ? "w-[112px] h-[56px] min-[1152px]:w-[144px] min-[1152px]:h-[72px]"
+                  : "w-[144px] h-[72px] min-[1152px]:w-[220px] min-[1152px]:h-[110px]",
               ].join(" ")}
             />
           </a>
@@ -175,11 +176,11 @@ export default function Nav() {
         {/* Drawer header */}
         <div className="flex items-center justify-between px-6 py-5 border-b border-[rgba(31,31,31,0.07)]">
           <Image
-            src="/images/logo.png"
-            alt="Cathaleya Souvenir Shop"
-            width={52}
+            src="/images/camellia.webp"
+            alt="Camellia Souvenir Shop"
+            width={104}
             height={52}
-            className="rounded-[8px]"
+            className="rounded-[8px] object-contain"
           />
           <button
             onClick={() => setMenuOpen(false)}

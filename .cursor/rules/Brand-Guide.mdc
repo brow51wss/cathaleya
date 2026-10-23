@@ -1,9 +1,9 @@
 ---
-description: Cathaleya Souvenir brand guide — enforces consistent colors, typography, spacing, UI patterns, and tone across all pages and sections.
+description: Camellia Souvenir brand guide — enforces consistent colors, typography, spacing, UI patterns, and tone across all pages and sections.
 alwaysApply: true
 ---
 
-# Cathaleya Souvenir — Brand Guide
+# Camellia Souvenir — Brand Guide
 
 Whenever a new section, page, or component is added, strictly follow this guide. Do not invent new colors, fonts, or UI patterns not listed here.
 
@@ -11,11 +11,11 @@ Whenever a new section, page, or component is added, strictly follow this guide.
 
 ## Brand Identity
 
-- **Full name:** Cathaleya Souvenir / Cathaleya Souvenir Shop
+- **Full name:** Camellia Souvenir / Camellia Souvenir Shop
 - **Tagline:** "Personalized · Thoughtful · Timeless"
 - **Eyebrow strap:** "Personalized Souvenirs · Est. 2021"
 - **Origin:** Sta. Cruz, Manila — Proudly Filipino-made
-- **Logo:** `/images/logo.png` — always use Next `Image`, `rounded-[8px]`, `object-contain`
+- **Logo:** `/images/camellia.webp` — always use Next `Image`, `rounded-[8px]`, `object-contain`
 - **Emphasis pattern:** Italicized key words use **Dancing Script** rendered as `<em className="not-italic font-[...var(--font-dancing)] text-[#C62839]">` on light backgrounds; use `text-[#D8B26E]` (gold) on dark backgrounds.
 
 ---

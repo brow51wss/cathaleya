@@ -4,9 +4,9 @@ import Footer from "@/components/Footer";
 import TrackedLink from "@/components/TrackedLink";
 
 export const metadata: Metadata = {
-  title: "Terms of Use — Cathaleya Souvenir",
+  title: "Terms of Use — Camellia Souvenir",
   description:
-    "Read the terms and conditions governing your use of the Cathaleya Souvenir website and our custom souvenir services.",
+    "Read the terms and conditions governing your use of the Camellia Souvenir website and our custom souvenir services.",
 };
 
 const Section = ({
@@ -60,7 +60,7 @@ export default function TermsOfUse() {
 
           <Section title="1. Acceptance of Terms">
             <p>
-              By accessing or using the Cathaleya Souvenir website
+              By accessing or using the Camellia Souvenir website
               (cathaleyasouvenir.com) or by placing an inquiry or order with
               us, you agree to be bound by these Terms of Use. If you do not
               agree, please do not use this website or our services.
@@ -75,7 +75,7 @@ export default function TermsOfUse() {
 
           <Section title="2. About Our Services">
             <p>
-              Cathaleya Souvenir designs and produces custom, personalized
+              Camellia Souvenir designs and produces custom, personalized
               souvenirs and keepsakes for events including — but not limited to
               — weddings, baptisms, birthdays, corporate events, graduations,
               and other milestone celebrations.
@@ -142,7 +142,7 @@ export default function TermsOfUse() {
               </li>
             </ul>
             <p>
-              Cathaleya Souvenir is not liable for errors that were present in
+              Camellia Souvenir is not liable for errors that were present in
               an approved proof. If a reprint is required due to client-approved
               errors, additional production costs will apply.
             </p>
@@ -152,7 +152,7 @@ export default function TermsOfUse() {
             <p>
               Production and delivery timelines are estimated and provided
               during the order confirmation process. While we strive to meet
-              every deadline, Cathaleya Souvenir is not liable for delays caused
+              every deadline, Camellia Souvenir is not liable for delays caused
               by:
             </p>
             <ul className="list-disc pl-6 flex flex-col gap-2">
@@ -191,7 +191,7 @@ export default function TermsOfUse() {
             <p>
               All content on this website — including text, photographs, design
               elements, logos, and product images — is the property of
-              Cathaleya Souvenir or used with permission from their respective
+              Camellia Souvenir or used with permission from their respective
               owners. You may not reproduce, distribute, or use any site
               content for commercial purposes without our explicit written
               consent.
@@ -201,7 +201,7 @@ export default function TermsOfUse() {
               your order, you confirm that you have the rights or permission to
               use those materials and that their use does not infringe upon
               any third party&apos;s intellectual property rights. You grant
-              Cathaleya Souvenir a limited license to use submitted materials
+              Camellia Souvenir a limited license to use submitted materials
               solely to fulfill your order.
             </p>
             <p>
@@ -237,7 +237,7 @@ export default function TermsOfUse() {
           <Section title="10. Limitation of Liability">
             <p>
               To the fullest extent permitted by applicable Philippine law,
-              Cathaleya Souvenir shall not be liable for any indirect,
+              Camellia Souvenir shall not be liable for any indirect,
               incidental, or consequential damages arising from your use of
               this website or our services, including — but not limited to —
               loss of profits, data, or goodwill.

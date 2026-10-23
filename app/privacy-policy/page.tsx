@@ -4,9 +4,9 @@ import Footer from "@/components/Footer";
 import TrackedLink from "@/components/TrackedLink";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy — Cathaleya Souvenir",
+  title: "Privacy Policy — Camellia Souvenir",
   description:
-    "Learn how Cathaleya Souvenir collects, uses, and protects your personal information in compliance with the Philippine Data Privacy Act (RA 10173).",
+    "Learn how Camellia Souvenir collects, uses, and protects your personal information in compliance with the Philippine Data Privacy Act (RA 10173).",
 };
 
 const Section = ({
@@ -46,7 +46,7 @@ export default function PrivacyPolicy() {
           </h1>
           <p className="text-[#6B5E55] text-[15px] leading-[1.7] max-w-[540px] mx-auto">
             Your privacy matters to us. This policy explains how we handle your
-            personal information when you interact with Cathaleya Souvenir.
+            personal information when you interact with Camellia Souvenir.
           </p>
           <p className="mt-4 font-[family-name:var(--font-montserrat)] text-[11px] tracking-[0.16em] uppercase text-[#B89A8A]">
             Last updated: April 2026
@@ -60,7 +60,7 @@ export default function PrivacyPolicy() {
 
           <Section title="1. Who We Are">
             <p>
-              Cathaleya Souvenir is a personalized souvenir and keepsake shop
+              Camellia Souvenir is a personalized souvenir and keepsake shop
               based in Sta. Cruz, Manila, Philippines. We craft custom souvenirs
               for weddings, baptisms, birthdays, corporate events, and other
               meaningful occasions.

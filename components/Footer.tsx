@@ -17,11 +17,11 @@ export default function Footer() {
           <div>
             <div className="mb-[18px]">
               <Image
-                src="/images/logo.png"
-                alt="Cathaleya Souvenir Shop"
-                width={72}
+                src="/images/camellia.webp"
+                alt="Camellia Souvenir Shop"
+                width={144}
                 height={72}
-                className="rounded-[8px]"
+                className="rounded-[8px] object-contain bg-[#FFF8F2]"
               />
             </div>
             <p className="leading-[1.7] max-w-[320px]">
@@ -65,7 +65,7 @@ export default function Footer() {
 
         {/* Bottom bar */}
         <div className="border-t border-[rgba(255,248,242,0.1)] pt-6 flex justify-between items-center font-[family-name:var(--font-montserrat)] text-[11px] tracking-[0.18em] uppercase text-[rgba(255,248,242,0.5)] max-[720px]:flex-col max-[720px]:gap-[14px] max-[720px]:text-center">
-          <span>© 2026 Cathaleya Souvenir · Est. 2021</span>
+          <span>© 2026 Camellia Souvenir · Est. 2021</span>
           <div className="flex items-center gap-[14px] text-[#D8B26E] font-[family-name:var(--font-bebas)]">
             <div className="h-px w-6 bg-[#D8B26E] opacity-60" />
             <StarOrnament />
