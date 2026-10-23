@@ -36,7 +36,8 @@ const securityHeaders = [
     key: "Content-Security-Policy",
     value: [
       "default-src 'self'",
-      "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://www.google-analytics.com https://www.clarity.ms",
+      // 'unsafe-eval' is added in development only — Next's dev server needs it to hydrate.
+      `script-src 'self' 'unsafe-inline'${process.env.NODE_ENV === "development" ? " 'unsafe-eval'" : ""} https://www.googletagmanager.com https://www.google-analytics.com https://www.clarity.ms`,
       "style-src 'self' 'unsafe-inline'",
       "img-src 'self' data: https://www.google-analytics.com",
       "font-src 'self'",

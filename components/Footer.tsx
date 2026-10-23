@@ -19,9 +19,9 @@ export default function Footer() {
               <Image
                 src="/images/camellia.webp"
                 alt="Camellia Souvenir Shop"
-                width={144}
-                height={72}
-                className="rounded-[8px] object-contain bg-[#FFF8F2]"
+                width={1663}
+                height={614}
+                className="h-[64px] w-auto rounded-[8px] object-contain bg-[#FFF8F2] px-3 py-2"
               />
             </div>
             <p className="leading-[1.7] max-w-[320px]">

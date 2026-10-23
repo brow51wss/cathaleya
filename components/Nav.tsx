@@ -84,7 +84,7 @@ export default function Nav() {
       <header className="bg-[#FFF8F2] border-b border-[rgba(31,31,31,0.07)] sticky top-0 z-30 backdrop-blur-sm">
         <div
           className={`max-w-[1280px] mx-auto px-10 grid grid-cols-[auto_1fr] min-[1152px]:grid-cols-[1fr_auto_1fr] gap-x-4 min-[1152px]:gap-x-10 items-center transition-[padding] duration-300 ease-in-out ${
-            scrolled ? "py-0" : "py-[22px]"
+            scrolled ? "py-0" : "py-[8px]"
           }`}
         >
           {/* Left nav — hidden below 1152px */}
@@ -116,21 +116,20 @@ export default function Nav() {
           {/* Logo — left on mobile, centered on 1152px+ */}
           <a
             href="/"
-            className="flex justify-start min-[1152px]:justify-center py-2"
-            style={{ marginTop: "-5px", marginBottom: isDesktop ? (scrolled ? "-3px" : "-100px") : "0", transition: "margin-bottom 0.3s ease-in-out" }}
+            className={`flex justify-start min-[1152px]:justify-center min-[1152px]:self-start ${scrolled ? "py-1" : "py-0"}`}
             aria-label="Camellia Souvenir"
           >
             <Image
               src="/images/camellia.webp"
               alt="Camellia Souvenir Shop"
-              width={240}
-              height={120}
+              width={1663}
+              height={614}
               priority
               className={[
-                "rounded-[8px] object-contain transition-all duration-300 ease-in-out",
+                "block object-contain transition-all duration-300 ease-in-out",
                 scrolled
-                  ? "w-[112px] h-[56px] min-[1152px]:w-[144px] min-[1152px]:h-[72px]"
-                  : "w-[144px] h-[72px] min-[1152px]:w-[220px] min-[1152px]:h-[110px]",
+                  ? "w-[130px] h-[48px] min-[1152px]:w-[173px] min-[1152px]:h-[64px]"
+                  : "w-[152px] h-[56px] min-[1152px]:w-[227px] min-[1152px]:h-[84px]",
               ].join(" ")}
             />
           </a>
@@ -151,7 +150,9 @@ export default function Nav() {
         <a
           href="/#contact"
           className={`fixed right-0 z-50 inline-flex items-center gap-[10px] font-[family-name:var(--font-montserrat)] font-semibold text-[11px] tracking-[0.2em] uppercase px-[22px] py-[13px] bg-[#C62839] text-white hover:bg-[#A41D2D] transition-all duration-300 cursor-pointer ${
-            scrolled ? "top-[14px]" : isDesktop ? "top-[8px]" : "top-[40px]"
+            scrolled
+              ? isDesktop ? "top-[13px]" : "top-[5px]"
+              : isDesktop ? "top-[27px]" : "top-[13px]"
           }`}
         >
           Inquire Now <span className="font-serif text-sm translate-y-[-1px]">→</span>
@@ -178,9 +179,9 @@ export default function Nav() {
           <Image
             src="/images/camellia.webp"
             alt="Camellia Souvenir Shop"
-            width={104}
-            height={52}
-            className="rounded-[8px] object-contain"
+            width={1663}
+            height={614}
+            className="h-[48px] w-auto object-contain"
           />
           <button
             onClick={() => setMenuOpen(false)}
