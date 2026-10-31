@@ -1,5 +1,7 @@
 import type { NextConfig } from "next";
 
+const isDev = process.env.NODE_ENV === "development";
+
 const securityHeaders = [
   // Prevent browsers from MIME-sniffing the content type
   { key: "X-Content-Type-Options", value: "nosniff" },
@@ -16,11 +18,14 @@ const securityHeaders = [
     value: "camera=(), microphone=(), geolocation=(), payment=()",
   },
 
-  // Force HTTPS for 2 years (Vercel already enforces TLS, this locks in browsers)
-  {
-    key: "Strict-Transport-Security",
-    value: "max-age=63072000; includeSubDomains; preload",
-  },
+  // Force HTTPS for 2 years (Vercel already enforces TLS, this locks in browsers).
+  // Skipped in development so browsers don't pin localhost to HTTPS.
+  ...(isDev
+    ? []
+    : [{
+        key: "Strict-Transport-Security",
+        value: "max-age=63072000; includeSubDomains; preload",
+      }]),
 
   // Content Security Policy
   // - script-src: 'self' + Next.js inline hydration ('unsafe-inline') +
@@ -37,17 +42,19 @@ const securityHeaders = [
     value: [
       "default-src 'self'",
       // 'unsafe-eval' is added in development only — Next's dev server needs it to hydrate.
-      `script-src 'self' 'unsafe-inline'${process.env.NODE_ENV === "development" ? " 'unsafe-eval'" : ""} https://www.googletagmanager.com https://www.google-analytics.com https://www.clarity.ms`,
+      `script-src 'self' 'unsafe-inline'${isDev ? " 'unsafe-eval'" : ""} https://www.googletagmanager.com https://www.google-analytics.com https://www.clarity.ms`,
       "style-src 'self' 'unsafe-inline'",
       "img-src 'self' data: https://www.google-analytics.com",
       "font-src 'self'",
-      "connect-src 'self' https://www.google-analytics.com https://region1.google-analytics.com https://www.clarity.ms https://c.clarity.ms",
+      `connect-src 'self'${isDev ? " ws: wss:" : ""} https://www.google-analytics.com https://region1.google-analytics.com https://www.clarity.ms https://c.clarity.ms`,
       "frame-src 'none'",
       "frame-ancestors 'none'",
       "object-src 'none'",
       "base-uri 'self'",
       "form-action 'self'",
-      "upgrade-insecure-requests",
+      // Production only: Safari/WebKit also upgrades http://localhost requests to https,
+      // which breaks CSS/JS/images when testing the dev server on iOS.
+      ...(isDev ? [] : ["upgrade-insecure-requests"]),
     ].join("; "),
   },
 ];

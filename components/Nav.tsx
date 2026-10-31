@@ -83,7 +83,7 @@ export default function Nav() {
     <>
       <header className="bg-[#FFF8F2] border-b border-[rgba(31,31,31,0.07)] sticky top-0 z-30 backdrop-blur-sm">
         <div
-          className={`max-w-[1280px] mx-auto px-10 grid grid-cols-[auto_1fr] min-[1152px]:grid-cols-[1fr_auto_1fr] gap-x-4 min-[1152px]:gap-x-10 items-center transition-[padding] duration-300 ease-in-out ${
+          className={`max-w-[1280px] mx-auto px-10 max-[720px]:px-5 grid grid-cols-[auto_1fr] min-[1152px]:grid-cols-[1fr_auto_1fr] gap-x-4 min-[1152px]:gap-x-10 items-center transition-[padding] duration-300 ease-in-out ${
             scrolled ? "py-0" : "py-[8px]"
           }`}
         >
@@ -128,8 +128,8 @@ export default function Nav() {
               className={[
                 "block object-contain transition-all duration-300 ease-in-out",
                 scrolled
-                  ? "w-[130px] h-[48px] min-[1152px]:w-[173px] min-[1152px]:h-[64px]"
-                  : "w-[152px] h-[56px] min-[1152px]:w-[227px] min-[1152px]:h-[84px]",
+                  ? "w-[108px] h-[40px] min-[1152px]:w-[173px] min-[1152px]:h-[64px]"
+                  : "w-[130px] h-[48px] min-[1152px]:w-[227px] min-[1152px]:h-[84px]",
               ].join(" ")}
             />
           </a>
@@ -149,10 +149,10 @@ export default function Nav() {
         {/* Inquire Now — fixed, never affects nav layout */}
         <a
           href="/#contact"
-          className={`fixed right-0 z-50 inline-flex items-center gap-[10px] font-[family-name:var(--font-montserrat)] font-semibold text-[11px] tracking-[0.2em] uppercase px-[22px] py-[13px] bg-[#C62839] text-white hover:bg-[#A41D2D] transition-all duration-300 cursor-pointer ${
+          className={`fixed right-0 z-50 max-[720px]:hidden inline-flex items-center gap-[10px] font-[family-name:var(--font-montserrat)] font-semibold text-[11px] tracking-[0.2em] uppercase px-[22px] py-[13px] bg-[#C62839] text-white hover:bg-[#A41D2D] transition-all duration-300 cursor-pointer ${
             scrolled
-              ? isDesktop ? "top-[13px]" : "top-[5px]"
-              : isDesktop ? "top-[27px]" : "top-[13px]"
+              ? isDesktop ? "top-[13px]" : "top-[1px]"
+              : isDesktop ? "top-[27px]" : "top-[9px]"
           }`}
         >
           Inquire Now <span className="font-serif text-sm translate-y-[-1px]">→</span>
@@ -170,8 +170,8 @@ export default function Nav() {
 
       {/* Slide-in panel */}
       <div
-        className={`fixed top-0 left-0 z-50 h-full w-[300px] bg-[#FFF8F2] shadow-2xl flex flex-col transition-transform duration-300 ease-in-out min-[1152px]:hidden ${
-          menuOpen ? "translate-x-0" : "-translate-x-full"
+        className={`fixed top-0 left-0 z-50 h-full w-[300px] bg-[#FFF8F2] flex flex-col transition-transform duration-300 ease-in-out min-[1152px]:hidden ${
+          menuOpen ? "translate-x-0 shadow-2xl" : "-translate-x-full"
         }`}
       >
         {/* Drawer header */}
