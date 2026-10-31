@@ -53,11 +53,11 @@ export default function Footer() {
             <ul className="flex flex-col gap-[11px] list-none m-0 p-0">
               <li>
                 <TrackedLink
-                  href="mailto:hello@cathaleyasouvenir.com"
+                  href="mailto:hello@dumlaoandco.com"
                   eventName="email_click"
                   eventParams={{ click_source: "footer" }}
                   className="hover:text-[#D8B26E] transition-colors"
-                >hello@cathaleyasouvenir.com</TrackedLink>
+                >hello@dumlaoandco.com</TrackedLink>
               </li>
             </ul>
           </div>

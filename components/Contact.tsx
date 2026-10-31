@@ -62,7 +62,7 @@ export default function Contact() {
                 Thank you! We&apos;ll be in touch within 24 hours.
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="grid grid-cols-2 gap-[14px]">
+              <form onSubmit={handleSubmit} className="grid grid-cols-2 gap-[14px] max-[720px]:grid-cols-1">
 
                 {/* Honeypot — hidden from real users, bots fill it automatically */}
                 <input
@@ -133,7 +133,7 @@ export default function Contact() {
                     className="w-full bg-transparent border-0 border-b border-[rgba(255,248,242,0.25)] text-[#FFF8F2] font-[family-name:var(--font-poppins)] text-[14px] pb-2 outline-none focus:border-[#D8B26E] transition-colors placeholder:text-[rgba(255,248,242,0.3)]"
                   />
                 </div>
-                <div className="col-span-2">
+                <div className="col-span-2 max-[720px]:col-span-1">
                   <label className="block font-[family-name:var(--font-montserrat)] text-[10px] tracking-[0.2em] uppercase text-[rgba(255,248,242,0.6)] mb-2">
                     Tell us a bit more
                   </label>
@@ -145,7 +145,7 @@ export default function Contact() {
                     className="w-full bg-transparent border-0 border-b border-[rgba(255,248,242,0.25)] text-[#FFF8F2] font-[family-name:var(--font-poppins)] text-[14px] pb-2 outline-none focus:border-[#D8B26E] transition-colors resize-y placeholder:text-[rgba(255,248,242,0.3)]"
                   />
                 </div>
-                <div className="col-span-2 mt-[14px] flex flex-col gap-3">
+                <div className="col-span-2 max-[720px]:col-span-1 mt-[14px] flex flex-col gap-3">
                   <button
                     type="submit"
                     disabled={loading}
@@ -155,7 +155,7 @@ export default function Contact() {
                   </button>
                   {error && (
                     <p className="text-[rgba(255,248,242,0.6)] text-[13px]">
-                      Something went wrong. Please try again or email us at hello@cathaleyasouvenir.com.
+                      Something went wrong. Please try again or email us at hello@dumlaoandco.com.
                     </p>
                   )}
                 </div>

@@ -3,8 +3,8 @@ import { Resend } from "resend";
 
 const resend = new Resend(process.env.RESEND_API_KEY);
 
-const BUSINESS_EMAIL = "hello@cathaleyasouvenir.com";
-const FROM_ADDRESS   = "Camellia Souvenir <hello@cathaleyasouvenir.com>";
+const BUSINESS_EMAIL = "hello@dumlaoandco.com";
+const FROM_ADDRESS   = "Camellia Souvenir <hello@dumlaoandco.com>";
 
 // Whitelist — must exactly match the <select> options in Contact.tsx
 const VALID_EVENT_TYPES = new Set([

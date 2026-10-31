@@ -281,12 +281,12 @@ export default function TermsOfUse() {
               <li>
                 <strong className="text-[#1F1F1F] font-medium">Email:</strong>{" "}
                 <TrackedLink
-                  href="mailto:hello@cathaleyasouvenir.com"
+                  href="mailto:hello@dumlaoandco.com"
                   eventName="email_click"
                   eventParams={{ click_source: "terms_of_use" }}
                   className="text-[#C62839] hover:text-[#A41D2D] transition-colors underline underline-offset-2"
                 >
-                  hello@cathaleyasouvenir.com
+                  hello@dumlaoandco.com
                 </TrackedLink>
               </li>
               <li>

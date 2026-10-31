@@ -68,12 +68,12 @@ export default function PrivacyPolicy() {
             <p>
               For any privacy-related questions, you may reach us at{" "}
               <TrackedLink
-                href="mailto:hello@cathaleyasouvenir.com"
+                href="mailto:hello@dumlaoandco.com"
                 eventName="email_click"
                 eventParams={{ click_source: "privacy_policy" }}
                 className="text-[#C62839] hover:text-[#A41D2D] transition-colors underline underline-offset-2"
               >
-                hello@cathaleyasouvenir.com
+                hello@dumlaoandco.com
               </TrackedLink>.
             </p>
           </Section>
@@ -233,12 +233,12 @@ export default function PrivacyPolicy() {
             <p>
               To exercise any of these rights, please contact us directly at{" "}
               <TrackedLink
-                href="mailto:hello@cathaleyasouvenir.com"
+                href="mailto:hello@dumlaoandco.com"
                 eventName="email_click"
                 eventParams={{ click_source: "privacy_policy" }}
                 className="text-[#C62839] hover:text-[#A41D2D] transition-colors underline underline-offset-2"
               >
-                hello@cathaleyasouvenir.com
+                hello@dumlaoandco.com
               </TrackedLink>
               .
             </p>
@@ -297,12 +297,12 @@ export default function PrivacyPolicy() {
               <li>
                 <strong className="text-[#1F1F1F] font-medium">Email:</strong>{" "}
                 <TrackedLink
-                  href="mailto:hello@cathaleyasouvenir.com"
+                  href="mailto:hello@dumlaoandco.com"
                   eventName="email_click"
                   eventParams={{ click_source: "privacy_policy" }}
                   className="text-[#C62839] hover:text-[#A41D2D] transition-colors underline underline-offset-2"
                 >
-                  hello@cathaleyasouvenir.com
+                  hello@dumlaoandco.com
                 </TrackedLink>
               </li>
               <li>
